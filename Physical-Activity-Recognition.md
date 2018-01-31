@@ -1,0 +1,1 @@
+Welcome to the page dedicated to the recognition of physical activity!
