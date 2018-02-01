@@ -4,7 +4,9 @@ This page contains information on how to configure the project.
 
 *** 
 
-* add in `build.gradle` in the dependencies section: compile' com. google. google. android. gms: play-services: 8.4.0'.
+add in `build.gradle` in the dependencies section: 
+
+    compile' com. google. google. android. gms: play-services: 8.4.0'.
 
 ***
 
